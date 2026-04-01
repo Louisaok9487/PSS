@@ -1,0 +1,5 @@
+{
+  "name": "Gesture Tempo Rhythm Game",
+  "description": "A rhythm game where you play rock, paper, scissors to the beat using hand gestures.",
+  "requestFramePermissions": ["camera"]
+}
